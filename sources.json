@@ -1,0 +1,11 @@
+[
+  {"name":"OpenAI 新闻","kind":"rss","url":"https://openai.com/news/rss.xml"},
+  {"name":"Google DeepMind 博客","kind":"rss","url":"https://deepmind.google/blog/rss.xml"},
+  {"name":"Anthropic 新闻室","kind":"newsroom","url":"https://www.anthropic.com/news"},
+  {"name":"DeepSeek API 更新日志","kind":"changelog","url":"https://api-docs.deepseek.com/updates.md"},
+  {"name":"DeepSeek 官方模型","kind":"models","url":"https://huggingface.co/api/models?author=deepseek-ai&sort=createdAt&direction=-1&limit=100"},
+  {"name":"Qwen 官方模型","kind":"models","url":"https://huggingface.co/api/models?author=Qwen&sort=createdAt&direction=-1&limit=100"},
+  {"name":"Qwen 博客","kind":"rss","url":"https://qwenlm.github.io/blog/index.xml"},
+  {"name":"GitHub Copilot 更新","kind":"copilot","url":"https://github.blog/changelog/label/copilot/feed/"},
+  {"name":"Hugging Face 博客","kind":"rss","url":"https://huggingface.co/blog/feed.xml"}
+]

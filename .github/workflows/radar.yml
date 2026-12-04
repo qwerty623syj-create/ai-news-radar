@@ -1,0 +1,53 @@
+name: AI 新闻雷达
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '3,13,23,33,43,53 * * * *'
+
+permissions:
+  contents: write
+concurrency:
+  group: ai-news-radar
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    if: vars.RADAR_ENABLED == 'true' && github.event.repository.visibility == 'public'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: 打开跨轮次记录
+        id: records
+        shell: bash
+        run: |
+          set -euo pipefail
+          records="$RUNNER_TEMP/radar-records"
+          remote_ref=$(git ls-remote --heads origin refs/heads/radar-state)
+          if [[ -n "$remote_ref" ]]; then
+            git fetch --depth=1 origin refs/heads/radar-state
+            git worktree add --detach "$records" FETCH_HEAD
+            test -s "$records/history.json"
+          else
+            git worktree add --orphan -b radar-state "$records"
+          fi
+      - name: 检查新消息并发往手机
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python3 radar.py --send --state "$RUNNER_TEMP/radar-records/history.json"
+      - name: 保存发送进度
+        if: always() && steps.records.outcome == 'success'
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/radar-records"
+          if [[ ! -f history.json ]]; then exit 0; fi
+          git add -- history.json
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name="AI 新闻雷达" -c user.email="github-actions[bot]@users.noreply.github.com" commit -m "更新雷达记录"
+          for attempt in 1 2 3; do
+            if git push origin HEAD:refs/heads/radar-state; then exit 0; fi
+            sleep 2
+          done
+          exit 1
