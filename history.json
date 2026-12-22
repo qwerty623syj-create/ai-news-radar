@@ -20,6 +20,16 @@
     "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
    },
    "label": "发布与更新"
+  },
+  {
+   "item": {
+    "date": "Tue, 22 Dec 2026 19:00:00 GMT",
+    "source": "OpenAI 新闻",
+    "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "url": "https://openai.com/index/chatgpt-financial-services-updates"
+   },
+   "label": "发布与更新"
   }
  ],
  "seen": {
@@ -27,6 +37,7 @@
   "086f843200ae41e63a75059ece3c6414e68edec2870fefda69475e602588dbc7": 20808,
   "08cc8b9b0431254e96742c463e9e4b298718d19874e75a486d4a49d3c3cdaaa5": 20808,
   "0b8ee7149ebbc71adbff7c0c1f47bcaf88681eb656634c5f04000936b5e2e5b2": 20802,
+  "0d7a0f3817208a7aa63e21537f1cc7ba2a05e172ebe23dc230e399de77e0b7ed": 20809,
   "0dd265486265929a186abd91b7c6f16e4243fcf8d418487868ddaa5dffbffde3": 20803,
   "0f577729102b2c524d9cd317c499b6260a0e127827fbd068f6fbdc1f0e70b02e": 20801,
   "105d9b3ffae974c795631892e3e990608dd70fb18dc4f6bf627ad7f7a514c792": 20804,
@@ -133,6 +144,7 @@
   "ce14f91151a560b6bc2b5884bb7c3201961dfa547fbdebfbf724c9baca501fc8": 20795,
   "cf6400b6c761a09362bce495c4b743979b9cc91d50efce2d3eb977be740a09af": 20803,
   "cf7ce5042eeea63db4d132a715f57a75aacc9c6c8fbc4b92de9f584db16a6b6b": 20809,
+  "d09e6c059265cae3e834a7db4a43cd07fa19c4cb7e802dcec0f5ee623fda0950": 20809,
   "d1f81878b83413a315e3a595faccec6291e271b45e71cc710ea510b66922f658": 20801,
   "d482de8568380d81089ad9de15f1cbdbeb4caa1e72709d9abfb08471df72da2d": 20803,
   "d4bbf5fabf5e79c4457e2f49a917b3931a32c338a4b9bd66019626cbc08eec2c": 20809,
