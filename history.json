@@ -30,6 +30,16 @@
     "url": "https://openai.com/index/chatgpt-financial-services-updates"
    },
    "label": "发布与更新"
+  },
+  {
+   "item": {
+    "date": "Thu, 24 Dec 2026 19:35:18 +0000",
+    "source": "GitHub Copilot 更新",
+    "summary": "This update brings inline chat handoff, more scheduling options for automations, and new ways to start remote sessions in GitHub Copilot for JetBrains. It also adds MCP elicitation support and lets y… The post Automations cron trigger and more in Copilot for JetBrains appeared first on The GitHub Blog .",
+    "title": "Automations cron trigger and more in Copilot for JetBrains",
+    "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains"
+   },
+   "label": "产品更新"
   }
  ],
  "seen": {
@@ -75,6 +85,7 @@
   "409712445bad78e9c70945cf232ebc94b5a93b22970ab52d6d4da6a01174a943": 20811,
   "40ed450664a92d797cf64b5c70b43e1ebd59d1275c07e86f282367f02db6c7d7": 20811,
   "4268313685faf872a10857b7da7a91b4d39382dac99e0c8a60a4bc2acf5107e7": 20804,
+  "441608701fb3c8de4011e5cabf80684e2fca955170a65cafbf481eaa152be6da": 20811,
   "458a90dc52c8cdb6c66a79f206d038aed66d2aa4dcb1770c11418caab8035666": 20801,
   "46057aa60be92d7cc3294f94a0787403c25a0ecb1df6aed40e2f3ed3276a953b": 20808,
   "466ec463b30dd5f4ae42fe707b501bcf0ccab0e31e815f6b9daac80a1d4639dd": 20801,
@@ -128,6 +139,7 @@
   "afe864e8f42875f4a2550d4edfb2330208db6a9cde529be050a33b4637da0d70": 20791,
   "b03cdd8db895d483d7949d472722038a3b0217bb0f8706d08e940bb9a3f7b9b1": 20796,
   "b1bcf7408bd6bd13579e793eeb3dfe599af976d51acd11e3cd73b5613fceb089": 20810,
+  "b2e87b72766f39967c262da93aa3a7571790459748ecc97b01d9aae80a838a86": 20811,
   "b38fe005dac344a2c43a6b5500857db8bf955facb9b9e36d0b04ca1e51533e7d": 20803,
   "b5cc167a1017520f5159d50ff639c1c9e3a81d5a1640bdf5688f25250caa96c1": 20806,
   "b75543b1f21fec087cb14abad0d3135b3459a6b564970b6733743d2e62a70dcd": 20803,
