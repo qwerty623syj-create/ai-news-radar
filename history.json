@@ -40,6 +40,16 @@
     "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains"
    },
    "label": "产品更新"
+  },
+  {
+   "item": {
+    "date": "2026-12-25",
+    "source": "DeepSeek API 更新日志",
+    "summary": "",
+    "title": "DeepSeek｜Search API now supports image search（2026-12-25）",
+    "url": "https://api-docs.deepseek.com/updates#date-2026-12-25"
+   },
+   "label": "API 更新"
   }
  ],
  "seen": {
@@ -56,6 +66,7 @@
   "19902152fffdad3d97b382285594ebd12af60204e90994cb340ef53a432c0d85": 20801,
   "1c94cbb073edf82a60b2b1c950f26dbb3f1b44f4e1bdbed6abe3f2a6e58052db": 20808,
   "1cfe9ebf387437e1740b586eae65b633655bb48df62c34f60ebf25c4e6268eb7": 20805,
+  "1e9e64f2ab0d39f6ec7a126d19c960fe3daf8722f2f5a9e87aa20154e98a69df": 20812,
   "1ea4539a56160936cc7b1bfab87439cfb47d0ce11cb01a0b843cef234bc15bb3": 20796,
   "1f770c3caedcb26f0a67dd850250516adeb536de7aa91fff501d8c55655cbd8d": 20801,
   "22023851746f94e1080d79ad8279d060431f9361d73d9a353155181399943179": 20804,
@@ -97,6 +108,7 @@
   "5bde3fc25b1a89e4b0bd481b4f732113d9364edd0e1f9b2c3be655bae200fda0": 20811,
   "5c2c844a7dbe402f225602e6e4c70663b62ea7dc2f21b832e9baa56f7b618e8c": 20799,
   "5c87ec2b6805bcad58005761f1425fea965612312ddbcc53bc3d2c9bac9548df": 20812,
+  "605fade2dda65a2175f2156831fe5343d1ec823ca78a012b0208d919387b91c1": 20812,
   "61539313d64e98ea89a368563d1d40ce135dba577aba3c64927c37623a52fca1": 20812,
   "63b5c77eb476ef298baf9e4c33be7e42f3151a882029cde0f130b16505c3f126": 20801,
   "6599af219aaf030bcec26b1af4a48d5274b2149907688bb9016747fd9b36efc5": 20804,
